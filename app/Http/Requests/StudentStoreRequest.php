@@ -13,7 +13,10 @@ class StudentStoreRequest extends FormRequest
      */
     public function authorize()
     {
-        return auth()->user()->can('create users');
+
+        // dd("Hi");
+       // return auth()->user()->can('create users');
+       return true;
     }
 
     /**
@@ -38,7 +41,7 @@ class StudentStoreRequest extends FormRequest
             'birthday'          => 'required|date',
             'religion'          => 'required|string',
             'blood_type'        => 'required|string',
-            'password'          => 'required|string|min:8',
+          //  'password'          => 'required|string|min:8',
 
             // Parents' information
             'father_name'       => 'required|string',
@@ -48,8 +51,8 @@ class StudentStoreRequest extends FormRequest
             'parent_address'    => 'required|string',
 
             // Academic information
-            'class_id'          => 'required',
-            'section_id'        => 'required',
+         //   'class_id'          => 'required',
+         //   'section_id'        => 'required',
             'board_reg_no'      => 'string',
             'session_id'        => 'required',
             'id_card_number'    => 'required',

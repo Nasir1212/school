@@ -47,6 +47,7 @@ class UserRepository implements UserInterface {
                     'password'      => Hash::make($request['password']),
                 ]);
                 $user->givePermissionTo(
+                    'create users',
                     'create exams',
                     'view exams',
                     'create exams rule',

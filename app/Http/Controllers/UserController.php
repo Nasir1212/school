@@ -116,6 +116,7 @@ class UserController extends Controller
      */
     public function storeStudent(StudentStoreRequest $request)
     {
+        dd($request->all());
         try {
             $this->userRepository->createStudent($request->validated());
             return back()->with('status', 'Student creation was successful!');
