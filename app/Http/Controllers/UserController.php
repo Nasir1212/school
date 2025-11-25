@@ -104,7 +104,7 @@ class UserController extends Controller
             'current_school_session_id' => $current_school_session_id,
             'school_classes'            => $school_classes,
         ];
-
+        
         return view('students.add', $data);
     }
 
@@ -116,7 +116,7 @@ class UserController extends Controller
      */
     public function storeStudent(StudentStoreRequest $request)
     {
-        dd($request->all());
+        
         try {
             $this->userRepository->createStudent($request->validated());
             return back()->with('status', 'Student creation was successful!');

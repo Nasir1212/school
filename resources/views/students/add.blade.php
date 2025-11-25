@@ -141,6 +141,8 @@
                                     <select  class="form-select" id="inputAssignToClass" name="class_id" required>
                                         @isset($school_classes)
                                             <option selected disabled>Please select a class</option>
+
+                                            <option value="1" >One</option>
                                             @foreach ($school_classes as $school_class)
                                                 <option value="{{$school_class->id}}" >{{$school_class->class_name}}</option>
                                             @endforeach
@@ -151,6 +153,7 @@
                                     <label for="inputAssignToSection" class="form-label">Assign to section:<sup><i class="bi bi-asterisk text-primary"></i></sup></label>
                                     <select class="form-select" id="inputAssignToSection" name="section_id" required>
                                         <option selected disabled>Please select a section</option>
+                                         <option value="2025" >2025</option>
                                     </select>
                                 </div>
                                 <div class="col-md-12">

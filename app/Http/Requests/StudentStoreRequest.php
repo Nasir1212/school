@@ -41,7 +41,7 @@ class StudentStoreRequest extends FormRequest
             'birthday'          => 'required|date',
             'religion'          => 'required|string',
             'blood_type'        => 'required|string',
-          //  'password'          => 'required|string|min:8',
+            'password'          => 'required|string|min:8',
 
             // Parents' information
             'father_name'       => 'required|string',
@@ -51,8 +51,8 @@ class StudentStoreRequest extends FormRequest
             'parent_address'    => 'required|string',
 
             // Academic information
-         //   'class_id'          => 'required',
-         //   'section_id'        => 'required',
+            'class_id'          => 'nullable',
+            'section_id'        => 'nullable',
             'board_reg_no'      => 'string',
             'session_id'        => 'required',
             'id_card_number'    => 'required',
